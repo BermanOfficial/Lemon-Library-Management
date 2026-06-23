@@ -41,17 +41,3 @@ To run the unit tests, execute the following command:
 ```bash
 python tests_for_library_system.py
 ```
-
-## Uploading to GitHub
-
-To upload this project to your GitHub repository, navigate to this folder in your command prompt and run your specific Git commands:
-
-```bash
-echo "# Lemon-Library-Management" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/BermanOfficial/Lemon-Library-Management.git
-git push -u origin main
-```
